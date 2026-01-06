@@ -1,0 +1,12 @@
+bin/
+obj/
+packages/
+riderModule.iml
+_ReSharper.Caches/
+.idea/
+libs/
+mod_jsons/
+*.dll
+*/assets/PortableMirror.png
+*/assets/SettingsCog.png
+*/assets/Trash.png
