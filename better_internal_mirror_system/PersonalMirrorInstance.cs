@@ -22,7 +22,7 @@ public class PersonalMirrorInstance : MonoBehaviour
 	
 	public readonly PersonalMirrorSettings Settings = new(); // Just start with a defaulted one
 
-	private GameObject _pickable = null!;
+	private BoxCollider _pickable = null!;
 	private GameObject _mirror = null!;
 
 	public BoxCollider BoxCollider => _pickable.GetComponent<BoxCollider>();
@@ -54,11 +54,11 @@ public class PersonalMirrorInstance : MonoBehaviour
 		// Add a GameObject that'll act as the picker trigger
 		try
 		{
-			_pickable = gameObject.transform.Find("OffsetTransform/Mirror").gameObject; //new GameObject("PickerHelper");
-			BoxCollider bc = _pickable.AddComponent<BoxCollider>();
-			bc.enabled = false;
-			bc.size = new Vector3(1f, 1f, 0.001f);
-			bc.isTrigger = true;
+			GameObject pickableObject = gameObject.transform.Find("OffsetTransform/Mirror").gameObject; //new GameObject("PickerHelper");
+			_pickable = pickableObject.AddComponent<BoxCollider>();
+			_pickable.enabled = false;
+			_pickable.size = new Vector3(1f, 1f, 0.001f);
+			_pickable.isTrigger = true;
 		}
 		catch (Exception e)
 		{
@@ -66,7 +66,7 @@ public class PersonalMirrorInstance : MonoBehaviour
 		}
 	}
 
-	public void SetPickingEnabled(bool value) => _pickable.SetActive(value);
+	public void SetPickingEnabled(bool value) => _pickable.enabled = value;
 
 	public void ApplySettings(PersonalMirrorSettings newSettings) => Settings.CopyFrom(newSettings, false);
 

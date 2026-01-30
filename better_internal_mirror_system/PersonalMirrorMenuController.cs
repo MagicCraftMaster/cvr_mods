@@ -117,9 +117,9 @@ public static class PersonalMirrorMenuController
 	{
 		if (_modCatMirror != null!) return;
 		// Prepare icons properly (I took these directly from the game but using a direct copy was frowned upon and this is how I was told I should do it)
-		QuickMenuAPI.PrepareIcon(ModName, "PortableMirror", Assembly.GetExecutingAssembly().GetManifestResourceStream("better_internal_mirror.assets.PortableMirror.png"));
-		QuickMenuAPI.PrepareIcon(ModName, "SettingsCog", Assembly.GetExecutingAssembly().GetManifestResourceStream("better_internal_mirror.assets.SettingsCog.png"));
-		QuickMenuAPI.PrepareIcon(ModName, "Trash", Assembly.GetExecutingAssembly().GetManifestResourceStream("better_internal_mirror.assets.Trash.png"));
+		QuickMenuAPI.PrepareIcon(ModName, "PortableMirror", Assembly.GetExecutingAssembly().GetManifestResourceStream("better_internal_mirror_system.assets.PortableMirror.png"));
+		QuickMenuAPI.PrepareIcon(ModName, "SettingsCog", Assembly.GetExecutingAssembly().GetManifestResourceStream("better_internal_mirror_system.assets.SettingsCog.png"));
+		QuickMenuAPI.PrepareIcon(ModName, "Trash", Assembly.GetExecutingAssembly().GetManifestResourceStream("better_internal_mirror_system.assets.Trash.png"));
 		
 		// Main Menu Entries
 		_modCatMirror   = _cvrUtilsPage.AddCategory("Personal Mirror", ModName);

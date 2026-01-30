@@ -341,6 +341,7 @@ public class PersonalMirrorSettings
 		OnSizeChanged.Invoke(Size);
 		OnAspectChanged.Invoke(Aspect);
 		OnDistanceChanged.Invoke(Distance);
+		OnShowInCameraChanged.Invoke(ShowInCamera);
 	}
 
 	public void CopyFrom(PersonalMirrorSettings newSettings, bool withDefaults)

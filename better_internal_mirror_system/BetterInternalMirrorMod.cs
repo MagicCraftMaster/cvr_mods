@@ -6,7 +6,7 @@ using MelonLoader;
 
 // ReSharper disable RedundantLambdaParameterType
 
-[assembly: MelonInfo(typeof(better_internal_mirror_system.BetterInternalMirrorMod), "Better Internal Mirror", "2.0.0", "MagicCraftMaster")]
+[assembly: MelonInfo(typeof(better_internal_mirror_system.BetterInternalMirrorMod), "Better Internal Mirror", "2.0.1", "MagicCraftMaster")]
 [assembly: MelonGame("ChilloutVR", "ChilloutVR")]
 
 namespace better_internal_mirror_system;
@@ -68,14 +68,14 @@ public class BetterInternalMirrorMod : MelonMod
 		try
 		{
 			PersonalMirrorMenuController.HackGameInternals();
+			PersonalMirrorMenuController.SetupUI();
+			PersonalMirrorMenuController.SetVanillaCategoryHidden(_prefReplace.Value);
+			PersonalMirrorMenuController.SetModCategoryHidden(_prefEnabled.Value);
 		}
 		catch (Exception e)
 		{
 			Logger?.Error(e.Message);
 		}
-		PersonalMirrorMenuController.SetupUI();
-		PersonalMirrorMenuController.SetVanillaCategoryHidden(_prefReplace.Value);
-		PersonalMirrorMenuController.SetModCategoryHidden(_prefEnabled.Value);
 	}
 
 	private static void PersonalMirror_SetupMirror()

@@ -47,4 +47,5 @@ This mod is able to replace the quick menu mirror menu with better settings and 
 * Better Internal Mirror > Replace
 
 ## Better Internal Mirror (Proof Of Concept Version)
+(Replaced by Better Internal Mirror System)
 This mod adds a new category in the quick menu near the mirror options with a new menu for that mirror. Be mindful that this mod is a bit hacky. Any issues related to saving are entirely caused by the game itself. I will be improving this later but for now this is just the proof of concept version.
